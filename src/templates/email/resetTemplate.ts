@@ -1,0 +1,104 @@
+export interface ResetTemplateVars {
+  email: string;
+  resetToken: string;
+  expiresInMinutes: number;
+}
+
+export class ResetTemplate {
+  public static render(vars: ResetTemplateVars): { html: string; text: string } {
+    const baseUrl = process.env.APP_URL || 'https://portal.edya.ai';
+    const resetUrl = `${baseUrl}/reset-password?token=${vars.resetToken}`;
+    const minutes = vars.expiresInMinutes || 30;
+
+    const html = `<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDYA Access Password Recovery</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #0d0f14; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased;">
+  <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #0d0f14; padding: 40px 10px;">
+    <tr>
+      <td align="center">
+        <table width="100%" style="max-width: 580px; background-color: #12141c; border: 1px solid #1f242f; border-radius: 16px; overflow: hidden; border-collapse: separate; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);">
+          <!-- HEADER -->
+          <tr>
+            <td style="padding: 32px 32px 24px 32px; border-bottom: 1px solid #1f242f; background-image: linear-gradient(135deg, #161a24 0%, #12141c 100%);">
+              <span style="font-size: 22px; font-weight: 900; letter-spacing: 0.1em; color: #ef4444; text-transform: uppercase;">EDYA</span>
+              <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #64748b; margin-left: 12px; padding: 2px 8px; background-color: #1c202d; border-radius: 4px; border: 1px solid #282f42;">CREDENTIAL RECOVERY</span>
+            </td>
+          </tr>
+          <!-- CONTENT -->
+          <tr>
+            <td style="padding: 32px; color: #cbd5e1; font-size: 14px; line-height: 1.6;">
+              <p style="margin-top: 0; font-size: 15px; color: #f8fafc; font-weight: 500;">Security Notice,</p>
+              <p style="color: #94a3b8; margin-bottom: 24px;">
+                A credential recovery challenge was initiated on the EDYA portal to update the access properties for <strong style="color: #f8fafc;">${vars.email}</strong>.
+              </p>
+
+              <p style="color: #94a3b8; margin-bottom: 30px;">
+                If you initiated this secure recovery attempt, activate the security path below. This transaction is valid for <strong style="color: #f8fafc;">${minutes} minutes</strong> and is restricted to single operational use.
+              </p>
+
+              <!-- BUTTON -->
+              <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 30px;">
+                <tr>
+                  <td align="center">
+                    <a href="${resetUrl}" style="background-color: #ef4444; color: #ffffff; text-decoration: none; padding: 14px 28px; border-radius: 8px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; display: inline-block; box-shadow: 0 4px 14px rgba(239, 68, 68, 0.35); border: 1px solid #dc2626;">
+                      Update Profile Password
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- MOCK TOKEN DETAIL -->
+              <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background-color: #1c1516; border: 1px solid #3d2426; border-radius: 12px;">
+                <tr>
+                  <td style="padding: 16px; color: #cb7a82; font-size: 12px;">
+                    <strong>Verification Details:</strong> The challenge token identifier matching this session block is:<br/>
+                    <span style="font-family: monospace; font-size: 14px; font-weight: bold; color: #f35f6e; display: inline-block; margin-top: 8px;">${vars.resetToken}</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- FOOTER -->
+          <tr>
+            <td style="padding: 24px 32px; background-color: #0b0d12; border-top: 1px solid #1f242f; text-align: centre; font-size: 10px; line-height: 1.5; color: #475569;">
+              <p style="margin: 0 0 6px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">EDYA CORE SECURE TRANSIT</p>
+              <p style="margin: 0; color: #475569;">Do not forward or expose this transmission content. If you did not issue this verification action, your account parameters remain safe.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`;
+
+    const text = `
+EDYA CREDENTIAL RECOVERY
+========================
+
+Security Notice,
+
+A credential recovery challenge was initiated on the EDYA portal to update the access properties for:
+${vars.email}
+
+If you initiated this secure recovery attempt, navigate to the URL below to complete the transition. This challenge is valid for ${minutes} minutes.
+
+Update URL:
+${resetUrl}
+
+Challenge Token Identifier:
+${vars.resetToken}
+
+---------------------------------------------------
+EDYA CORE SECURE TRANSIT
+Do not forward or expose this transmission content. If you did not issue this verification action, your account parameters remain safe.
+`;
+
+    return { html, text };
+  }
+}

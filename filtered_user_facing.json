@@ -1,0 +1,926 @@
+[
+  {
+    "file": "src/App.tsx",
+    "line": 440,
+    "term": "center",
+    "text": "AI INFRASTRUCTURE OPERATIONS: RUNTIME PROVIDER OPERATIONS CENTER"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 3230,
+    "term": "optimize",
+    "text": "action === 'performance' ? 'Optimize Performance' :"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 5633,
+    "term": "optimization",
+    "text": "{ id: 'system', name: 'System Parameters', category: 'Settings', description: 'Configure global API latency and toggle experimental optimization flags' },"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 5807,
+    "term": "catalog",
+    "text": "{ id: 'model_discovery', name: 'Model Discovery', subtitle: 'Search and register new active provider models', tags: ['model', 'discovery', 'find', 'catalog'] },"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 5810,
+    "term": "catalog",
+    "text": "{ id: 'catalog_sync', name: 'Catalog Sync', subtitle: 'Harmonize model registries with NVIDIA NIM and cloud vendor APIs', tags: ['catalog', 'sync', 'nvidia', 'nim', 'api'] },"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 5813,
+    "term": "catalog",
+    "text": "{ id: 'evolving_models_engine', name: 'Evolving Models', subtitle: 'Configure autonomic catalog evolution & probation metrics', tags: ['evolving', 'models', 'engine', 'autonomic', 'probation'] }"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 17922,
+    "term": "catalog",
+    "text": "🔗 Canonical Catalog"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18333,
+    "term": "catalog",
+    "text": "<h5 className=\"text-[12px] font-black uppercase tracking-wider text-[var(--color-text-secondary)]\">Canonical Model Catalog Service</h5>"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18811,
+    "term": "analyzer",
+    "text": "<span className=\"text-xs font-black uppercase text-indigo-400 tracking-wider\">Active Probing Analyzer</span>"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18887,
+    "term": "organization",
+    "text": "<label className=\"block text-[10px] font-bold uppercase text-[var(--color-text-tertiary)] mb-1\">Organization Account Email</label>"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18917,
+    "term": "organization",
+    "text": "<label className=\"block text-[10px] font-bold uppercase text-[var(--color-text-tertiary)] mb-1\">Organization Namespace</label>"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18946,
+    "term": "organization",
+    "text": "'organization',"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 18983,
+    "term": "organization",
+    "text": "Organization-level credentials are NOT configured. Only a system user with role <strong>super_admin</strong> can perform the initial structural binding."
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 19040,
+    "term": "organization",
+    "text": "<p className=\"text-[11px] text-[var(--color-text-tertiary)] font-medium\">Provider: GitHub • Repository Scope: Organization-Level</p>"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 19335,
+    "term": "analyzer",
+    "text": "activeEdyaHubPanel === 'runtime' ? 'Cognitive Runtime Analyzer' :"
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 22879,
+    "term": "analyzed",
+    "text": "- <strong>DependencyHealthAgent:</strong> Analyzed imports and peer packages; confirmed 0 breaking mutations."
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 23795,
+    "term": "optimize",
+    "text": "description: \"Trigger AI Coding Assist to explain, refactor, or optimize\","
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 23805,
+    "term": "analyze",
+    "text": "description: \"Analyze workspace error stacks or diagnostics with AI guidance\","
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 23922,
+    "term": "optimize",
+    "text": "description: \"Trigger AI Coding Assist to explain, refactor, or optimize\","
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 23932,
+    "term": "analyze",
+    "text": "description: \"Analyze workspace error stacks or diagnostics with AI guidance\","
+  },
+  {
+    "file": "src/App.tsx",
+    "line": 27364,
+    "term": "organization",
+    "text": "<span className=\"text-[9px] text-[var(--color-text-tertiary)] mt-1 font-medium\">Organization only</span>"
+  },
+  {
+    "file": "src/components/AgentGovernanceViews.tsx",
+    "line": 444,
+    "term": "analyze",
+    "text": "{ seq: 2, agent: 'Spreadsheet Agent (p_sheet)', task: 'Analyze ledger tables', dur: '600ms' },"
+  },
+  {
+    "file": "src/components/AgentGovernanceViews.tsx",
+    "line": 1014,
+    "term": "organization",
+    "text": "<option value=\"organization-wide\">organisation-wide</option>"
+  },
+  {
+    "file": "src/components/AgentMeshWorkspace.tsx",
+    "line": 767,
+    "term": "center",
+    "text": "{/* Interactive Blueprint Canvas Viewer (Center/Right) */}"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 1508,
+    "term": "optimized",
+    "text": "<option value=\"none\">None (Optimized)</option>"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 2937,
+    "term": "analyze",
+    "text": "{ seq: 2, agent: 'Spreadsheet Agent (p_sheet)', task: 'Analyze ledger tables', dur: '600ms' },"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 3187,
+    "term": "optimization",
+    "text": "{/* SUB-TAB 7: PERFORMANCE OPTIMIZATION RUNTIME HEARTBEATS */}"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 3219,
+    "term": "optimized",
+    "text": "<span>Optimized SLA Average Queue delay: {concurrency.averageQueueWaitMs}ms</span>"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 3224,
+    "term": "optimization",
+    "text": "{/* Database & cache optimization regions */}"
+  },
+  {
+    "file": "src/components/AgentOperationsCenter.tsx",
+    "line": 3632,
+    "term": "catalog",
+    "text": "{/* Standard Scenarios Catalog */}"
+  },
+  {
+    "file": "src/components/ArtifactIntelligencePanel.tsx",
+    "line": 171,
+    "term": "optimized",
+    "text": "triggerToast(`Successfully generated ${format.toUpperCase()} binary! Bundle optimized.`, \"success\");"
+  },
+  {
+    "file": "src/components/ArtifactIntelligencePanel.tsx",
+    "line": 474,
+    "term": "optimized",
+    "text": "<strong className=\"text-emerald-400 text-xs block\">CPU-First Optimized</strong>"
+  },
+  {
+    "file": "src/components/ArtifactRenderer.tsx",
+    "line": 163,
+    "term": "optimized",
+    "text": "<strong className=\"text-cyan-400 font-extrabold block text-[10px]\">16 Cores (Optimized)</strong>"
+  },
+  {
+    "file": "src/components/AutonomousExecutionWorkspace.tsx",
+    "line": 590,
+    "term": "center",
+    "text": "{/* Security / Recovery Diagnostic Center */}"
+  },
+  {
+    "file": "src/components/AutonomousExecutionWorkspace.tsx",
+    "line": 716,
+    "term": "analyzed",
+    "text": "Real-time physical server resources are analyzed on-host before compiling and launching agent workflows. High pressure invokes auto-throttled safe admissions."
+  },
+  {
+    "file": "src/components/BrainGearsIcon.tsx",
+    "line": 90,
+    "term": "center",
+    "text": "{/* 1. Top-Right Medium Gear (Center: 68, 30) */}"
+  },
+  {
+    "file": "src/components/BrainGearsIcon.tsx",
+    "line": 97,
+    "term": "center",
+    "text": "{/* 2. Bottom-Right Larger Gear (Center: 68, 65) */}"
+  },
+  {
+    "file": "src/components/BrainGearsIcon.tsx",
+    "line": 104,
+    "term": "center",
+    "text": "{/* 3. Outer Small Interlocking Gear (Center: 86, 48) */}"
+  },
+  {
+    "file": "src/components/DeploymentInfrastructureOperationsCenter.tsx",
+    "line": 526,
+    "term": "optimized",
+    "text": "desc: 'Topological scheduling with paged-attention mapping optimized for ultra-high concurrency.'"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 72,
+    "term": "optimization",
+    "text": "const [activeReportType, setActiveReportType] = useState<'reasoning' | 'hotswap' | 'conflict' | 'optimization' | 'health' | 'safety' | 'telemetry'>('reasoning');"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 259,
+    "term": "optimization",
+    "text": "`Optimization rule successfully applied to layout rendering tree: ${message}`,"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 279,
+    "term": "optimization",
+    "text": "case 'optimization':"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 314,
+    "term": "center",
+    "text": "ADMIN CONTROL CENTER"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 370,
+    "term": "center",
+    "text": "{/* Synchronous User Notifications center */}"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 783,
+    "term": "analyzer",
+    "text": "Token Properties Analyzer"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 954,
+    "term": "analyze",
+    "text": "<p className=\"text-[10px] text-zinc-500 uppercase font-mono\">Select a registered git system to analyze</p>"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 1125,
+    "term": "optimization",
+    "text": "{/* 5. DESIGN OPTIMIZATION ENGINE RECOMMENDATIONS */}"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 1130,
+    "term": "optimizations",
+    "text": "Heuristic Layout Optimizations"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 1328,
+    "term": "optimization",
+    "text": "setActiveReportType('optimization');"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 1333,
+    "term": "optimization",
+    "text": "<span className=\"text-[10px] uppercase block tracking-wider font-black\">4. DESIGN OPTIMIZATION REPORT</span>"
+  },
+  {
+    "file": "src/components/DesignRepositoryManager.tsx",
+    "line": 1576,
+    "term": "analyzed",
+    "text": "Analyzed {linterResult.fileScanned} logical boundaries inside limits."
+  },
+  {
+    "file": "src/components/DesignSandboxWorkspace.tsx",
+    "line": 340,
+    "term": "customized",
+    "text": "<span>Builds customized reports for validation.</span>"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 12,
+    "term": "optimization",
+    "text": "category: \"cleanup\" | \"dead_code\" | \"optimization\" | \"dependency\" | \"consistency\";"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 435,
+    "term": "optimize",
+    "text": "{!isInfraAdmin && !isDeveloperUser ? \"Prune stale previews, clean unused assets, and optimize dependency health\" : \"Automated Platform Cleansing, Load Val, & Structural Maintenance\"}"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 484,
+    "term": "optimization",
+    "text": "<span>{!isInfraAdmin && !isDeveloperUser ? \"Build Optimization\" : \"Refactor Proposals\"}</span>"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 588,
+    "term": "optimized",
+    "text": "{!isInfraAdmin && !isDeveloperUser ? \"Optimized\" : \"Consolidated\"}"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 680,
+    "term": "optimization",
+    "text": "{isPublicUser ? \"Optimization Score\" : \"Cohesion Indicator\"}"
+  },
+  {
+    "file": "src/components/EngineMaintenance.tsx",
+    "line": 1040,
+    "term": "analyze",
+    "text": "{ id: \"memory\", name: \"Memory Leak Analyzer\", icon: BarChart3, desc: \"Analyze runtime Garbage Collection and heap expansion\" }"
+  },
+  {
+    "file": "src/components/EngineMaintenancePanel.tsx",
+    "line": 64,
+    "term": "optimize",
+    "text": "name: \"Optimize Workspace Cache\","
+  },
+  {
+    "file": "src/components/EngineMaintenancePanel.tsx",
+    "line": 121,
+    "term": "optimized",
+    "text": "`[SUCCESS] Engine optimized! Estimated recovery: ${action.estimatedSaves}`"
+  },
+  {
+    "file": "src/components/EngineMaintenancePanel.tsx",
+    "line": 191,
+    "term": "optimized",
+    "text": "EDYA Engine is highly optimized. Execute safety checks of unused systems."
+  },
+  {
+    "file": "src/components/MySkillsPanel.tsx",
+    "line": 233,
+    "term": "favorites",
+    "text": "{/* Background Spark effect for Gold star favorites */}"
+  },
+  {
+    "file": "src/components/MySkillsPanel.tsx",
+    "line": 250,
+    "term": "favorite",
+    "text": "{/* Favorite Flag */}"
+  },
+  {
+    "file": "src/components/MySkillsPanel.tsx",
+    "line": 271,
+    "term": "favorite",
+    "text": "{/* Actions Bar for favorite & mute */}"
+  },
+  {
+    "file": "src/components/MySkillsPanel.tsx",
+    "line": 273,
+    "term": "favorite",
+    "text": "{/* Favorite Button */}"
+  },
+  {
+    "file": "src/components/OrchestrationInfrastructureOperationsCenter.tsx",
+    "line": 506,
+    "term": "customize",
+    "text": "Change the concurrency allocation structures to customize multithread priority dispatching mechanics."
+  },
+  {
+    "file": "src/components/OrchestrationResilienceDashboard.tsx",
+    "line": 407,
+    "term": "optimized",
+    "text": "Commit Optimized Redirect Route"
+  },
+  {
+    "file": "src/components/RuntimeMaturityDashboard.tsx",
+    "line": 639,
+    "term": "optimize",
+    "text": "This module maps pricing metrics ($M tokens, Watt-hours computed, average execution latency) per Large Language Model. You can estimate cost projections across payloads and optimize route priorities below."
+  },
+  {
+    "file": "src/components/RuntimeMaturityDashboard.tsx",
+    "line": 686,
+    "term": "optimization",
+    "text": "{/* Smart Optimization Advisor & projection simulator */}"
+  },
+  {
+    "file": "src/components/RuntimeMaturityDashboard.tsx",
+    "line": 755,
+    "term": "optimization",
+    "text": "<label className=\"text-[var(--color-text-tertiary)] uppercase block font-bold mb-1.5\">Optimization Criteria Goal:</label>"
+  },
+  {
+    "file": "src/components/SkillStudio.tsx",
+    "line": 104,
+    "term": "centers",
+    "text": "'Subledger accounting splits mapping transactions to appropriate cost centers',"
+  },
+  {
+    "file": "src/components/SkillStudio.tsx",
+    "line": 181,
+    "term": "licenses",
+    "text": "fullOverview: 'An developer-focused security partner that operates behind team version controllers. It scans package.json modifications for deprecated licenses, checks system images for vulnerabilities, and outputs compliance grades for release branches.',"
+  },
+  {
+    "file": "src/components/SkillStudio.tsx",
+    "line": 183,
+    "term": "license",
+    "text": "'Continuous license validation (flags AGPL or non-compliant libraries)',"
+  },
+  {
+    "file": "src/components/SkillStudio.tsx",
+    "line": 250,
+    "term": "modeling",
+    "text": "workflows: ['Ad-hoc database question answering', 'Weekly KPI change diagnostics', 'Automated data modeling runs'],"
+  },
+  {
+    "file": "src/components/SkillStudio.tsx",
+    "line": 345,
+    "term": "modeling",
+    "text": "purpose: 'Drive active financial wellness by analysing personal portfolios, highlighting growth options, and modeling low-risk compound yields.',"
+  },
+  {
+    "file": "src/components/SkillSuggestBlock.tsx",
+    "line": 223,
+    "term": "customized",
+    "text": "⚠️ Customized workspace setup utilizes non-cloned, separate topology layouts to protect proprietary architectures."
+  },
+  {
+    "file": "src/components/WorkforceAssignments.tsx",
+    "line": 68,
+    "term": "optimize",
+    "text": "title: 'Optimize Database Indexing Engine',"
+  },
+  {
+    "file": "src/components/WorkforceAssignments.tsx",
+    "line": 69,
+    "term": "analyze",
+    "text": "description: 'Analyze querying profiles and rewrite high-frequency join parameters for linear-to-brutalist queries.',"
+  },
+  {
+    "file": "src/components/WorkforceAssignments.tsx",
+    "line": 265,
+    "term": "analyzing",
+    "text": "addLog('WORKFORCE::SHUFFLE_MODE_ACTIVATED -> Analyzing optimal allocation path.', 'sys');"
+  },
+  {
+    "file": "src/components/WorkforceAssignments.tsx",
+    "line": 628,
+    "term": "analyze",
+    "text": "Select a task workspace to analyze allocations"
+  },
+  {
+    "file": "src/components/WorkforceCollaborationPanel.tsx",
+    "line": 108,
+    "term": "analyzing",
+    "text": "\"Analyzing instruction tokens. Verifying thread safety bounds for External Workspace connectors.\","
+  },
+  {
+    "file": "src/components/diagnostics/ChatDiagnosticsPanel.tsx",
+    "line": 332,
+    "term": "analyze",
+    "text": "Ready to analyze incoming traffic. Run a generation or chat from the model sandbox workspace to see internal streaming states register live right here."
+  },
+  {
+    "file": "src/components/engine/AIInfrastructureDashboard.tsx",
+    "line": 317,
+    "term": "analyzing",
+    "text": "{isDiagnosticRunning === 'auto-' + targetId.replace('Tab-', '') ? '🔍 Analyzing...' : '🔍 Auto-Detect Capabilities'}"
+  },
+  {
+    "file": "src/components/engine/AIInfrastructureDashboard.tsx",
+    "line": 1452,
+    "term": "center",
+    "text": "{/* DYNAMIC OPEN-SOURCE ECOSYSTEM MANAGEMENT CENTER (Part 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11) */}"
+  },
+  {
+    "file": "src/components/engine/AIInfrastructureDashboard.tsx",
+    "line": 1766,
+    "term": "optimizer",
+    "text": "{ name: 'DSPy Optimizer Node', type: 'compiling', features: 'auto-prompter compiler, BootstrapFewShot alignment, metric-guided scaling', protocol: 'REST JSON API', bindings: 'python-sdk >= 3.8', executionMode: 'Sequential profiling batching', adapters: 'DSPy Connector', metaJson: '{\"max_bootstrapped_demos\": 4}', compatibility: 'Ollama local and remote TensorRT-LLM', capabilities: 'self-correction, tools-routing' }"
+  },
+  {
+    "file": "src/components/engine/AiAssistPanel.tsx",
+    "line": 286,
+    "term": "optimize",
+    "text": "<div className=\"text-[10px] font-bold text-[var(--color-text-primary)]\">Optimize</div>"
+  },
+  {
+    "file": "src/components/engine/AutonomousAgentsDashboard.tsx",
+    "line": 189,
+    "term": "analyzing",
+    "text": "addLog(\"Analyzing static metadata declarations...\");"
+  },
+  {
+    "file": "src/components/engine/DebugPanel.tsx",
+    "line": 308,
+    "term": "analyze",
+    "text": "title=\"Analyze and suggest code fix with Core AI Agent\""
+  },
+  {
+    "file": "src/components/engine/DesignLockMode.tsx",
+    "line": 128,
+    "term": "behavior",
+    "text": "{/* Responsive Inference stacking behavior preview panel */}"
+  },
+  {
+    "file": "src/components/engine/EnvironmentDeploymentDashboard.tsx",
+    "line": 115,
+    "term": "optimizer",
+    "text": "{/* 2. Primary Layout: Environments Navigator & Placement Optimizer */}"
+  },
+  {
+    "file": "src/components/engine/EnvironmentDeploymentDashboard.tsx",
+    "line": 255,
+    "term": "optimization",
+    "text": "<strong>OPTIMIZATION SUMMARY:</strong>"
+  },
+  {
+    "file": "src/components/engine/EnvironmentDeploymentDashboard.tsx",
+    "line": 266,
+    "term": "analyzers",
+    "text": "{/* Right Side: Risk Analyzers & Deployment Memory logs (5 cols) */}"
+  },
+  {
+    "file": "src/components/engine/EnvironmentDeploymentDashboard.tsx",
+    "line": 269,
+    "term": "center",
+    "text": "{/* Active Risks Control Center */}"
+  },
+  {
+    "file": "src/components/engine/ExecutionTimelineVisualizer.tsx",
+    "line": 66,
+    "term": "optimized",
+    "text": "subTasks: ['Compiled layout templates in memory', 'Inserted Tailwind accessibility directives', 'Type imports optimized']"
+  },
+  {
+    "file": "src/components/engine/GovernanceSecurityCollaborationDashboard.tsx",
+    "line": 210,
+    "term": "analyze",
+    "text": "The following promotional and refactoring proposals are currently queued. Review risk scores, analyze compliance anomalies, and manually override parameters safely."
+  },
+  {
+    "file": "src/components/engine/GovernanceSecurityCollaborationDashboard.tsx",
+    "line": 444,
+    "term": "optimization",
+    "text": "{/* RIGHT COLUMN: Multi-User Collaboration Feed & Self Optimization Gated Pipeline (5 cols) */}"
+  },
+  {
+    "file": "src/components/engine/GovernanceSecurityCollaborationDashboard.tsx",
+    "line": 536,
+    "term": "optimization",
+    "text": "<TrendingUp className=\"w-4 h-4 text-purple-400\" /> Self-Healing & Optimization Gated Pipeline"
+  },
+  {
+    "file": "src/components/engine/GovernanceSecurityCollaborationDashboard.tsx",
+    "line": 540,
+    "term": "optimization",
+    "text": "Compliance-vetted optimization pipeline. Autopilot recommendations list below, but absolutely require manual approvals to progress onto the live sandbox."
+  },
+  {
+    "file": "src/components/engine/RuntimeShell.tsx",
+    "line": 206,
+    "term": "center",
+    "text": "alignItems: 'center',"
+  },
+  {
+    "file": "src/components/engine/RuntimeShell.tsx",
+    "line": 207,
+    "term": "center",
+    "text": "justifyContent: 'center'"
+  },
+  {
+    "file": "src/components/engine/RuntimeTelemetryObservabilityDashboard.tsx",
+    "line": 333,
+    "term": "optimizations",
+    "text": "{/* Caching & Concurrency Optimizations Foundations */}"
+  },
+  {
+    "file": "src/components/engine/RuntimeTelemetryObservabilityDashboard.tsx",
+    "line": 336,
+    "term": "optimizer",
+    "text": "<Sliders className=\"w-4 h-4 text-purple-400\" /> Performance Optimizer & Cache Control Room"
+  },
+  {
+    "file": "src/components/engine/SharedKnowledgeMemoryDashboard.tsx",
+    "line": 87,
+    "term": "optimization",
+    "text": "category: 'optimization',"
+  },
+  {
+    "file": "src/components/engine/SharedKnowledgeMemoryDashboard.tsx",
+    "line": 510,
+    "term": "analyze",
+    "text": "Micro-agents continuously analyze system risks and link exceptions directly. Simulate a failures trigger mode to see the ripple analysis below."
+  },
+  {
+    "file": "src/components/shared/DataTable.tsx",
+    "line": 8,
+    "term": "center",
+    "text": "align?: 'left' | 'right' | 'center';"
+  },
+  {
+    "file": "src/governance/ArchitectureCleanupPanel.tsx",
+    "line": 110,
+    "term": "analyzing",
+    "text": "<span className=\"text-[10px] font-black uppercase tracking-widest text-[var(--color-text-tertiary)]\">Analyzing System Architecture...</span>"
+  },
+  {
+    "file": "src/governance/ArchitectureGovernancePanel.tsx",
+    "line": 989,
+    "term": "center",
+    "text": "{/* TAB 5: CLEANUP GOVERNANCE CENTER & STALE INVENTORY */}"
+  },
+  {
+    "file": "src/governance/ArchitectureGovernancePanel.tsx",
+    "line": 1505,
+    "term": "analyzed",
+    "text": "<p className=\"text-[10px] text-[var(--color-text-tertiary)] mt-1 font-medium\">Read-Only Scan parameters successfully analyzed.</p>"
+  },
+  {
+    "file": "src/governance/EDYA_CONSTITUTION.md",
+    "line": 121,
+    "term": "optimization",
+    "text": "All cleanup, refactoring, and optimization agents must operate in a strict **Proposal-First Mode**:"
+  },
+  {
+    "file": "src/governance/EDYA_CONSTITUTION.md",
+    "line": 122,
+    "term": "analyze",
+    "text": "`Analyze` ➔ `Detect` ➔ `Propose` ➔ `Human Approval` ➔ `Apply` ➔ `Verify` ➔ `Rollback Validation`"
+  },
+  {
+    "file": "src/governance/EDYA_GLOBAL_COMMAND_PALETTE_REPORT.md",
+    "line": 46,
+    "term": "organization",
+    "text": "| `users` | Organization directory and accounts | Database Proxy | **VERIFIED** |"
+  },
+  {
+    "file": "src/governance/EDYA_GLOBAL_RUNTIME_SYNCHRONIZATION_REPORTS.md",
+    "line": 104,
+    "term": "modeling",
+    "text": "- *Thinking*: +3% (Modeling architecture)"
+  },
+  {
+    "file": "src/governance/EDYA_PROTECTED_ARCHITECTURE_REPORT.md",
+    "line": 7,
+    "term": "optimization",
+    "text": "To protect core structural units of the EDYA platform while allowing public users to freely maintain, clean up, and optimization their own builds, the system creates strict **Protected Architecture Zones**."
+  },
+  {
+    "file": "src/governance/EDYA_SAFE_CLEANUP_GOVERNANCE_REPORT.md",
+    "line": 21,
+    "term": "optimization",
+    "text": "3. **Rollback Checks**: A transactional backup checkpoint is generated prior to applying any code optimization or asset pruning."
+  },
+  {
+    "file": "src/governance/GovernanceDashboard.tsx",
+    "line": 1774,
+    "term": "analyze",
+    "text": "Analyze Intent & Verify Safeguard ✓"
+  },
+  {
+    "file": "src/governance/GovernanceDashboard.tsx",
+    "line": 2644,
+    "term": "analyzing",
+    "text": "Analyzing..."
+  },
+  {
+    "file": "src/governance/ObservabilityPanel.tsx",
+    "line": 272,
+    "term": "center",
+    "text": "{/* SECTION 1: PRODUCTION OPERATIONS COMMAND CENTER HEADER */}"
+  },
+  {
+    "file": "src/governance/ObservabilityPanel.tsx",
+    "line": 536,
+    "term": "analyzer",
+    "text": "{/* Continuous Security Observability Analyzer (Part 9) */}"
+  },
+  {
+    "file": "src/governance/OwnershipLifecyclePanel.tsx",
+    "line": 525,
+    "term": "organizational",
+    "text": "<p className=\"text-[10px] uppercase font-black text-[var(--color-text-primary)] tracking-wider\">Simulate Organizational Transitions Or Inactivity</p>"
+  },
+  {
+    "file": "src/governance/RemediationGovernancePanel.tsx",
+    "line": 587,
+    "term": "analyzing",
+    "text": "{isSimulatingId === selectedProposal.id ? \"Analyzing build...\" : \"Trigger Simulation Check\"}"
+  },
+  {
+    "file": "src/governance/RemediationGovernancePanel.tsx",
+    "line": 688,
+    "term": "analyze",
+    "text": "Select a code proposal to analyze Safe Self-Maintenance checks."
+  },
+  {
+    "file": "src/governance/TrustGovernancePanel.tsx",
+    "line": 498,
+    "term": "analyzing",
+    "text": "<span className=\"text-emerald-400\">ANALYZING STATIC AND PORT ISOLATION BORDERS...</span>"
+  },
+  {
+    "file": "src/governance/TrustGovernancePanel.tsx",
+    "line": 587,
+    "term": "optimize",
+    "text": "- Optimize Node"
+  },
+  {
+    "file": "src/governance/step11CleanupReport.md",
+    "line": 9,
+    "term": "cataloged",
+    "text": "As EDYA transitions from active feature development to production deployment-grade stabilization, **Step 11** executes a rigorous structural and technical debt alignment. Following the strict governance rules of \"proposal → approval → apply → verify\", legacy code paths, duplicated mock registries, unreferenced layout elements, and shadow hooks have been cataloged, quarantined, and deprecated."
+  },
+  {
+    "file": "src/governance/step11CleanupReport.md",
+    "line": 81,
+    "term": "optimized",
+    "text": "- *Result*: **PASSING** (Clean asset tree generated with optimized chunking)."
+  },
+  {
+    "file": "src/governance/step11CleanupReport.md",
+    "line": 88,
+    "term": "cataloged",
+    "text": "The following non-blocking technical debt items are cataloged for eventual resolution during subsequent maintenance cycles:"
+  },
+  {
+    "file": "src/hub/InfrastructureControl.tsx",
+    "line": 1167,
+    "term": "catalog",
+    "text": "title=\"Refresh System Catalog\""
+  },
+  {
+    "file": "src/hub/InfrastructureControl.tsx",
+    "line": 1338,
+    "term": "catalog",
+    "text": "<p className=\"text-xs text-[var(--color-text-tertiary)]\">Polling secure infrastructure keys catalog...</p>"
+  },
+  {
+    "file": "src/hub/InfrastructureControl.tsx",
+    "line": 2038,
+    "term": "catalog",
+    "text": "The central Evolving Models Engine handles provider catalog alignment, live NIM probing, and sandboxed probation rules."
+  },
+  {
+    "file": "src/hub/InfrastructureControl.tsx",
+    "line": 2301,
+    "term": "optimize",
+    "text": "<span className=\"text-[9.5px] leading-relaxed text-[var(--color-text-tertiary)] block\">Optimize resource management on low-spec sandboxes before booting GPU weights.</span>"
+  },
+  {
+    "file": "src/hub/InfrastructureControl.tsx",
+    "line": 2471,
+    "term": "catalogs",
+    "text": "{ step: 6, name: \"Registry Synchronization\", desc: \"Verify synchronization between catalogs and in-memory caches.\" },"
+  },
+  {
+    "file": "src/hub/RuntimePanel.tsx",
+    "line": 144,
+    "term": "optimization",
+    "text": "`# NVIDIA NIM Optimization instructions\\n- Enforce strict JSON output schemas where relevant.\\n- Custom streaming token length: 2048.\\n- Minimize explanation verbosity; focus output on pure code blocks.`"
+  },
+  {
+    "file": "src/hub/RuntimePanel.tsx",
+    "line": 1337,
+    "term": "optimize",
+    "text": "<p className=\"text-[11px] text-[var(--color-text-tertiary)]\">These instructions will be appended specifically to NVIDIA Compatible Adapter requests to optimize code execution layout.</p>"
+  },
+  {
+    "file": "src/hub/RuntimePanel.tsx",
+    "line": 1410,
+    "term": "optimized",
+    "text": "<span className=\"text-[8px] text-emerald-500 font-bold block mt-0.5\">-12% (Optimized)</span>"
+  },
+  {
+    "file": "src/projects/ProjectBlueprintView.tsx",
+    "line": 428,
+    "term": "analyze",
+    "text": "text: `You are an expert platform AI Architect. Analyze the provided engineering blueprint sections for structural inconsistencies, architectural conflicts, UX visual drift, missing design constraints, and implementation mismatches. Provide a brief, scannable, high-impact list of precise warnings and suggested remedial code modifications.`"
+  },
+  {
+    "file": "src/projects/ProjectBlueprintView.tsx",
+    "line": 432,
+    "term": "analyze",
+    "text": "text: `Analyze this blueprint specification for inconsistencies and evolutionary refinements:\\n\\n${JSON.stringify(blueprint, null, 2)}`"
+  },
+  {
+    "file": "src/projects/ProjectBlueprintView.tsx",
+    "line": 476,
+    "term": "analyze",
+    "text": "text: `Analyze the active guidelines draft and generate a single-line, highly accurate architectural commit message. Summarize active sections. Output ONLY the checkout message. No markdown.`"
+  },
+  {
+    "file": "src/projects/ProjectBlueprintView.tsx",
+    "line": 1208,
+    "term": "analyzing",
+    "text": "<p className=\"text-[9.5px] text-[var(--color-text-secondary)] font-medium italic\">Analyzing design references conflicts and state flow boundaries...</p>"
+  },
+  {
+    "file": "src/projects/ProjectDetails.tsx",
+    "line": 1205,
+    "term": "organization",
+    "text": "const handleTransferOwnership = async (newType: 'personal' | 'organization') => {"
+  },
+  {
+    "file": "src/projects/ProjectDetails.tsx",
+    "line": 1613,
+    "term": "center",
+    "text": "{/* GOVERNANCE CONTROL CENTER / ROLES VIEW */}"
+  },
+  {
+    "file": "src/projects/ProjectDetails.tsx",
+    "line": 1688,
+    "term": "organization",
+    "text": "onClick={() => handleTransferOwnership('organization')}"
+  },
+  {
+    "file": "src/projects/ProjectDetails.tsx",
+    "line": 1689,
+    "term": "organization",
+    "text": "disabled={project.ownerType === 'organization'}"
+  },
+  {
+    "file": "src/settings/SettingsWorkspace.tsx",
+    "line": 231,
+    "term": "catalog",
+    "text": "throw new Error(data.error || \"Failed live model catalog discovery\");"
+  },
+  {
+    "file": "src/settings/SettingsWorkspace.tsx",
+    "line": 337,
+    "term": "catalogs",
+    "text": "{ id: 'providers', label: 'Model Providers & Catalogs', icon: <Cpu className=\"w-4 h-4\" /> },"
+  },
+  {
+    "file": "src/settings/SettingsWorkspace.tsx",
+    "line": 371,
+    "term": "catalog",
+    "text": "<p className=\"text-[10px] text-[var(--color-text-tertiary)] mt-1 uppercase tracking-tight\">Inspect, ping, and run Live Model Catalog Discovery for computing pools</p>"
+  },
+  {
+    "file": "src/settings/SettingsWorkspace.tsx",
+    "line": 614,
+    "term": "catalog",
+    "text": "{isExpanded ? 'Hide' : 'Catalog'}"
+  },
+  {
+    "file": "src/settings/SettingsWorkspace.tsx",
+    "line": 629,
+    "term": "catalog",
+    "text": "<p className=\"text-[10px] font-black text-amber-500 uppercase tracking-wide\">Static Fallback Catalog Active</p>"
+  },
+  {
+    "file": "src/users/PublicUsersSection.tsx",
+    "line": 962,
+    "term": "customize",
+    "text": "Customize GPU allocation ratios, maximum concurrently active tasks, and daily token limits for each signup tier. These quotas apply to both custom user accounts and regional developer nodes."
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 478,
+    "term": "analyze",
+    "text": "step: 'analyze',"
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 481,
+    "term": "analyze",
+    "text": "} else if (current === 'analyze') {"
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 579,
+    "term": "analyze",
+    "text": "'[STAGE 2/10] [ANALYZE] Running static AST check and parsing no-touch annotations (@edya-protected-runtime)... OK.',"
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 1382,
+    "term": "analyze",
+    "text": "EDYA will NOT blindly mutate code. It triggers a 6-stage dry-run loop to analyze state hooks and trace potential blast radius."
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 1402,
+    "term": "analyze",
+    "text": "{refactorState.step === 'analyze' && ("
+  },
+  {
+    "file": "src/workspace/BuildChatPanel.tsx",
+    "line": 1404,
+    "term": "analyze",
+    "text": "<span className=\"text-[9px] font-black text-[var(--color-accent)] uppercase block\">[STAGE 1: ANALYZE IMPORTS]</span>"
+  }
+]

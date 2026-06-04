@@ -1,0 +1,35 @@
+{
+  "active": [],
+  "recent": [
+    {
+      "chatId": "chat-1780565304998",
+      "requestId": "req_b03adccad2d8391e",
+      "executionId": "req_b03adccad2d8391e",
+      "provider": "NVIDIA NIM (Primary cloud)",
+      "status": "Cancelled",
+      "chunkCount": 0,
+      "tokenCount": 0,
+      "startTime": 1780565305262,
+      "elapsedTime": 10,
+      "currentFunction": "fetch",
+      "currentAwait": "await fetch()",
+      "providerStatus": "Healthy",
+      "executionState": "Cancelled",
+      "endTime": 1780565305272,
+      "firstChunkReceived": "NO",
+      "chunksCount": 0,
+      "lastChunkTimestamp": 0,
+      "currentBlockingFunction": "fetch",
+      "currentBlockingAwait": "await fetch()",
+      "failoverTriggered": "NO",
+      "fallbackProvider": "None",
+      "tokensGenerated": 0,
+      "lastSuccessfulTransition": "Routing",
+      "lastTransitionTimestamp": 1780565305263,
+      "fetchStart": 1780565305263,
+      "headersReceived": 0,
+      "firstChunkReceivedTime": 0,
+      "completionReceived": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "EDYA 7",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

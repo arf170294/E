@@ -1,0 +1,87 @@
+[
+  {
+    "providerId": "nvidia-nim",
+    "providerName": "NVIDIA NIM (Primary cloud)",
+    "providerType": "Cloud Provider",
+    "endpoint": "https://integrate.api.nvidia.com/v1",
+    "credentialId": "cred-nvidia-nim",
+    "discoveryCapabilities": ["coding", "debugging", "orchestration-reasoning", "low-latency-inference"],
+    "status": "online"
+  },
+  {
+    "providerId": "openai-cloud",
+    "providerName": "OpenAI Enterprise (GPT-4o)",
+    "providerType": "Cloud Provider",
+    "endpoint": "https://api.openai.com/v1",
+    "credentialId": "cred-openai-cloud",
+    "discoveryCapabilities": ["coding", "reasoning", "debugging"],
+    "status": "unconfigured"
+  },
+  {
+    "providerId": "ollama-local",
+    "providerName": "Ollama Self-Hosted (Fallback)",
+    "providerType": "Local Provider",
+    "endpoint": "http://localhost:11434",
+    "credentialId": "",
+    "discoveryCapabilities": ["coding", "debugging", "low-latency-inference", "local-offline-support"],
+    "status": "offline"
+  },
+  {
+    "providerId": "vllm-enterprise",
+    "providerName": "vLLM Unified Worker Console",
+    "providerType": "Local Provider",
+    "endpoint": "http://cluster-gpu-vllm.internal.edya:8000",
+    "credentialId": "",
+    "discoveryCapabilities": ["coding", "debugging", "orchestration-reasoning", "reasoning", "low-latency-inference"],
+    "status": "unconfigured"
+  },
+  {
+    "providerId": "llama-cpp",
+    "providerName": "llama.cpp Web Server",
+    "providerType": "Local Provider",
+    "endpoint": "http://localhost:8080/v1",
+    "credentialId": "",
+    "discoveryCapabilities": ["low-latency-inference", "debugging"],
+    "status": "offline"
+  },
+  {
+    "providerId": "groq-cloud",
+    "providerName": "Groq Cloud Enterprise",
+    "providerType": "Cloud Provider",
+    "endpoint": "https://api.groq.com",
+    "credentialId": "cred-groq-cloud",
+    "discoveryCapabilities": ["coding", "reasoning", "low-latency-inference"],
+    "status": "online"
+  },
+  {
+    "providerId": "cerebras-cloud",
+    "providerName": "Cerebras Inference Cloud",
+    "providerType": "Cloud Provider",
+    "endpoint": "https://api.cerebras.ai",
+    "credentialId": "cred-cerebras-cloud",
+    "discoveryCapabilities": ["coding", "reasoning", "low-latency-inference"],
+    "status": "online"
+  },
+  {
+    "providerId": "huggingface-hub",
+    "providerName": "Hugging Face Hub (Model Hub)",
+    "providerType": "Model Hub",
+    "endpoint": "https://api-inference.huggingface.co/v1",
+    "credentialId": "",
+    "discoveryCapabilities": [
+      "coding",
+      "reasoning",
+      "debugging",
+      "speech-to-text",
+      "speech_to_text",
+      "text-to-speech",
+      "vision-understanding",
+      "ocr",
+      "embeddings",
+      "image-generation",
+      "classification",
+      "translation"
+    ],
+    "status": "online"
+  }
+]
